@@ -1,0 +1,165 @@
+{
+  "maincategories": [
+    {"id": 1, "name": "Grocery"},
+    {"id": 2, "name": "Cafe"},
+    {"id": 3, "name": "Fresh"},
+    {"id": 4, "name": "Toys"},
+    {"id": 5, "name": "Electronics"},
+    {"id": 6, "name": "Mobile"},
+    {"id": 7, "name": "Beauty"},
+    {"id": 8, "name": "Fashion"}
+  ],
+  "subcategories": [
+    {"id": 101, "name": "Snacks", "parentId": 1},
+    {"id": 102, "name": "Rice", "parentId": 1},
+    {"id": 103, "name": "Laundry Care", "parentId": 1},
+    {"id": 104, "name": "Household Cleaning", "parentId": 1},
+
+    {"id": 201, "name": "Cold Coffee", "parentId": 2},
+    {"id": 202, "name": "Hot Coffee", "parentId": 2},
+    {"id": 203, "name": "Drinks", "parentId": 2},
+
+    {"id": 301, "name": "Fruits", "parentId": 3},
+    {"id": 302, "name": "Vegetables", "parentId": 3},
+
+    {"id": 401, "name": "Soft Toys", "parentId": 4},
+    {"id": 402, "name": "Activities & Sports Toys", "parentId": 4},
+    {"id": 403, "name": "Art & Craft Toys", "parentId": 4},
+
+    {"id": 501, "name": "Kitchen Needs", "parentId": 5},
+    {"id": 502, "name": "Office Needs", "parentId": 5},
+    {"id": 503, "name": "Music Buffs", "parentId": 5},
+
+    {"id": 601, "name": "Apple", "parentId": 6},
+    {"id": 602, "name": "Realme", "parentId": 6},
+    {"id": 603, "name": "Samsung", "parentId": 6},
+
+    {"id": 701, "name": "Cosmetics", "parentId": 7},
+    {"id": 702, "name": "Skincare", "parentId": 7},
+
+    {"id": 801, "name": "Mens", "parentId": 8},
+    {"id": 802, "name": "Womens", "parentId": 8},
+    {"id": 803, "name": "Kids", "parentId": 8}
+  ],
+  "subsubcategories": [
+    {"id": 10101, "name": "Ice Cream", "parentId": 101},
+    {"id": 10102, "name": "Veg Snacks", "parentId": 101},
+    {"id": 10103, "name": "Non-Veg Snacks", "parentId": 101},
+
+    {"id": 10201, "name": "Basmati Rice", "parentId": 102},
+    {"id": 10202, "name": "Raw Rice", "parentId": 102},
+    {"id": 10203, "name": "Boiled Rice", "parentId": 102},
+
+    {"id": 10301, "name": "Detergent Powder", "parentId": 103},
+    {"id": 10302, "name": "Detergent Liquid", "parentId": 103},
+
+    {"id": 10401, "name": "Floor Cleaner", "parentId": 104},
+    {"id": 10402, "name": "Kitchen Cleaner", "parentId": 104},
+
+    {"id": 20101, "name": "Hazelnut Cold Coffee", "parentId": 201},
+    {"id": 20102, "name": "Spanish Coffee", "parentId": 201},
+    {"id": 20103, "name": "Vietnamese Cold Coffee", "parentId": 201},
+
+    {"id": 20201, "name": "Hot Americano", "parentId": 202},
+    {"id": 20202, "name": "Latte Stock", "parentId": 202},
+
+    {"id": 20301, "name": "Lemon Iced Tea", "parentId": 203},
+    {"id": 20302, "name": "Mixed Berry Shake", "parentId": 203},
+    {"id": 20303, "name": "Coconut Chia Cooler", "parentId": 203},
+
+    {"id": 30101, "name": "Strawberry", "parentId": 301},
+    {"id": 30102, "name": "Apple", "parentId": 301},
+    {"id": 30103, "name": "Orange", "parentId": 301},
+    {"id": 30104, "name": "Banana", "parentId": 301},
+    {"id": 30105, "name": "Mango Sindhura", "parentId": 301},
+
+    {"id": 30201, "name": "Tomato", "parentId": 302},
+    {"id": 30202, "name": "Carrots", "parentId": 302},
+    {"id": 30203, "name": "Potatoes", "parentId": 302},
+    {"id": 30204, "name": "Broccoli", "parentId": 302},
+    {"id": 30205, "name": "Grown Spinach", "parentId": 302},
+
+    {"id": 40101, "name": "Cat Toy", "parentId": 401},
+    {"id": 40102, "name": "Unicorn Toy", "parentId": 401},
+    {"id": 40103, "name": "Octopus Teddy Toy", "parentId": 401},   
+    {"id": 40104, "name": "Penguin Toy", "parentId": 401},
+    {"id": 40105, "name": "Teddy Bear Toy", "parentId": 401},
+
+    {"id": 40201, "name": "Step-Building", "parentId": 402},
+    {"id": 40202, "name": "Ludo", "parentId": 402},
+    {"id": 40203, "name": "Number Puzzle Floor Mat", "parentId": 402},
+    {"id": 40204, "name": "Archery and Carry Quiver", "parentId": 402},
+    {"id": 40205, "name": "Chess", "parentId": 402},
+
+    {"id": 40301, "name": "Glitter Pipe Cleaners for Craft", "parentId": 403},
+    {"id": 40302, "name": "School Project and Fun Crafts", "parentId": 403},
+    {"id": 40303, "name": "Peacock Design Painting", "parentId": 403},
+    {"id": 40304, "name": "Wooden Doll Painting", "parentId": 403},
+    
+    {"id": 50101, "name": "Whiteline Plastic Torsio Plus Hand Blender", "parentId": 501},
+    {"id": 50102, "name": "Airfryer", "parentId": 501},
+    {"id": 50103, "name": "Sandwich Maker", "parentId": 501},
+    {"id": 50104, "name": "Coffee Maker", "parentId": 501},
+    {"id": 50105, "name": "Ice Maker Machine", "parentId": 501},
+    
+    {"id": 50201, "name": "Wireless Mouse", "parentId": 502},
+    {"id": 50202, "name": "Zebronics Wired Keyboard", "parentId": 502},
+    {"id": 50203, "name": "Sandisk Ultra 64 GB USB", "parentId": 502},
+    {"id": 50204, "name": "Zebronics ZEB-180HB 3 Ports", "parentId": 502},
+    {"id": 50205, "name": "Everprotect Multi Plug", "parentId": 502},
+
+    {"id": 50301, "name": "Wired Earphones", "parentId": 503},
+    {"id": 50302, "name": "Bluetooth Speaker with Wireless", "parentId": 503},
+    {"id": 50303, "name": "Ear Wireless Bluetooth Headphones", "parentId": 503},
+    {"id": 50304, "name": "Portronics Wireless Stereo Headset", "parentId": 503},
+    {"id": 50305, "name": "Aroma NB138 Ascrow", "parentId": 503},
+
+    {"id": 60101, "name": "Apple iPhone 11 Pro", "parentId": 601},
+    {"id": 60102, "name": "Apple iPhone 12 Mini", "parentId": 601},
+    {"id": 60103, "name": "Apple iPhone 14", "parentId": 601},
+    {"id": 60104, "name": "Apple iPhone 15", "parentId": 601},
+    {"id": 60105, "name": "Apple iPhone 17e Pro", "parentId": 601},
+
+    {"id": 60201, "name": "Realme P4 5G", "parentId": 602},
+    {"id": 60202, "name": "Realme Narzo 50i", "parentId": 602},
+    {"id": 60203, "name": "Realme Narzo 60 Pro 5G", "parentId": 602},
+    {"id": 60204, "name": "Realme C83 5G Mobile Phone", "parentId": 602},
+    {"id": 60205, "name": "Realme Narzo 80 Lite 5G", "parentId": 602},
+
+    {"id": 60301, "name": "Samsung Galaxy A35 5G", "parentId": 603},
+    {"id": 60302, "name": "Samsung Galaxy S23 FE 5G", "parentId": 603},
+    {"id": 60303, "name": "Galaxy A57 A37 5G", "parentId": 603},
+    {"id": 60304, "name": "Samsung Galaxy S24 5G", "parentId": 603},
+    {"id": 60305, "name": "Samsung Galaxy A03s", "parentId": 603},
+
+    {"id": 70101, "name": "Blush", "parentId": 701},
+    {"id": 70102, "name": "Lipsticks", "parentId": 701},
+    {"id": 70103, "name": "Brushes", "parentId": 701},
+    {"id": 70104, "name": "Eyelashes Set", "parentId": 701},
+    {"id": 70105, "name": "Matte Nail Polish", "parentId": 701},
+    
+    {"id": 70201, "name": "POND'S Serum Boost Sunscreen", "parentId": 702},
+    {"id": 70202, "name": "Gel Sunscreen", "parentId": 702},
+    {"id": 70203, "name": "Dot & Key Vitamin C + E Super Bright Sunscreen", "parentId": 702},
+    {"id": 70204, "name": "Foxtale Glow Sunscreen", "parentId": 702},
+    {"id": 70205, "name": "Lakme", "parentId": 702},
+
+    {"id": 80101, "name": "Gym Vest", "parentId": 801},
+    {"id": 80102, "name": "Full Sleeve T-Shirt", "parentId": 801},
+    {"id": 80103, "name": "Comfy Latest Men Shirts", "parentId": 801},
+    {"id": 80104, "name": "Mens Cotton Track Pant", "parentId": 801},
+    {"id": 80105, "name": "Maleno Men's Solid Cream Trousers", "parentId": 801},
+
+    {"id": 80201, "name": "Women Fancy Dress", "parentId": 802},
+    {"id": 80202, "name": "Stylish Printed Women Dress", "parentId": 802},
+    {"id": 80203, "name": "Shirt Combo", "parentId": 802},
+    {"id": 80204, "name": "Charming Floral Pattern Gown for Weddings", "parentId": 802},
+    {"id": 80205, "name": "Delta Fabric Dresses", "parentId": 802},
+
+    {"id": 80301, "name": "Kids Stylish T-Shirt", "parentId": 803},
+    {"id": 80302, "name": "Boys Traditional Dhoti & Shirt", "parentId": 803},
+    {"id": 80303, "name": "Frock for Girls", "parentId": 803},
+    {"id": 80304, "name": "Party Kurta", "parentId": 803},
+    {"id": 80305, "name": "Girls Fancy Top Palazzo Set", "parentId": 803}
+  ]
+}

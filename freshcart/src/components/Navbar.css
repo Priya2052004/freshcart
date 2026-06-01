@@ -1,0 +1,80 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 5%;
+  background-color: #fff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05); 
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo h2 {
+  margin: 0;
+  color: #ff3278; 
+  font-weight: 800;
+  cursor: pointer;
+}
+
+
+.search-bar input {
+  padding: 10px 15px;
+  width: 400px;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  outline: none;
+  font-size: 14px;
+  transition: border 0.3s;
+}
+
+.search-bar input:focus {
+  border-color: #ff3278;
+}
+
+
+.nav-actions {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+
+.nav-action-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 15px;
+  color: #1e293b;
+  transition: color 0.2s;
+}
+
+.nav-action-btn:hover {
+  color: #ff3278;
+}
+
+
+.icon {
+  font-size: 18px;
+}
+
+
+.cart-count {
+  background: #ff3278;
+  color: white;
+  padding: 2px 7px;
+  border-radius: 50%;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+
+@media (max-width: 768px) {
+  .search-bar input {
+    width: 200px;
+  }
+}

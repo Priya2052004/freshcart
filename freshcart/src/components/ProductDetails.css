@@ -1,0 +1,107 @@
+/* 1. Modal Overlay - பின்னணி மற்றும் விண்டோ அமைப்பு */
+.pd-overlay {
+  position: fixed;
+  top: 0; left: 0; width: 100%; height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.pd-modal {
+  background: white;
+  width: 90%;
+  max-width: 1000px;
+  padding: 30px;
+  border-radius: 20px;
+  position: relative;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.close-btn {
+  position: absolute;
+  top: 15px; right: 20px;
+  font-size: 30px; cursor: pointer; border: none; background: none;
+  z-index: 10;
+}
+
+
+.product-details-container {
+  display: flex !important;
+  flex-direction: row;
+  gap: 50px;
+  margin-top: 20px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+
+.pdp-left-single {
+  flex: 0 0 500px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.main-image-view-single {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+}
+
+.main-image-view-single img {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  object-fit: contain;
+  margin-bottom: 25px;
+}
+
+
+.pdp-add-to-cart-btn {
+  width: 100%;
+  background-color: #ff3278; 
+  color: white;
+  border: none;
+  padding: 15px 0;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.pdp-counter-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  background-color: #ff3278;
+  border-radius: 12px;
+  padding: 4px;
+  height: 52px;
+}
+
+.pdp-counter-btn { background: none; border: none; color: white; font-size: 24px; cursor: pointer; width: 45px; }
+.pdp-counter-value { color: white; font-size: 18px; font-weight: 800; }
+
+
+.pdp-right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.pdp-title { font-size: 28px; font-weight: 700; color: #0f172a; margin: 0 0 10px 0; }
+.pdp-main-price { font-size: 32px; font-weight: 800; color: #0f172a; margin-top: 10px; }
+.pdp-old-price { font-size: 16px; color: #94a3b8; text-decoration: line-through; }
+
+
+.coupons-section { margin-top: 20px; }
+.view-coupons { color: #ff3278; font-weight: bold; cursor: pointer; }

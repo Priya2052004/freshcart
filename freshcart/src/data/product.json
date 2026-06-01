@@ -1,0 +1,1472 @@
+{
+    "products":[
+
+    {
+        "id":1,
+        "name":"Kwality Wall's Oreo and Cream Tub",
+        "price":50,
+        "oldPrice":60,
+        "maincategoryId":1,
+        "subCategoryId":101,
+        "subsubCategoryId":10101,
+        "image":"Oreo.png",
+        "rating":4.5,
+        "description":"Delicious Oreo and cream flavoured ice cream tub"
+        
+    },
+    {
+        "id":2,
+        "name":"Amul Ice Cream Tub",
+        "price":100,
+        "oldPrice":120,
+        "maincategoryId":1,
+        "subCategoryId":101,
+        "subsubCategoryId":10101,
+        "image":"Amul.png",
+        "rating":4.5,
+        "description":"Delicious Amul and cream flavoured ice cream tub"
+        
+    },
+    {
+        "id":3,
+        "name":"Pista Ice Cream Tub",
+        "price":120,
+        "oldPrice":140,
+        "maincategoryId":1,
+        "subCategoryId":101,
+        "subsubCategoryId":10101,
+        "image":"Pista.png",
+        "rating":4.5,
+        "description":"Delicious Pista and cream flavoured ice cream tub"
+        
+    },
+    {
+        "id":4,
+        "name":"Butterscotch Ice Cream Tub",
+        "price":120,
+        "oldPrice":140,
+        "maincategoryId":1,
+        "subCategoryId":101,
+        "subsubCategoryId":10101,
+        "image":"Butterscotch.png",
+        "rating":4.5,
+        "description":"Delicious Butterscotch and cream flavoured ice cream tub"
+    },
+    {
+        
+        "id":5,
+        "name":"McCain Onion Rings ",
+        "price":120,
+        "oldPrice":140,
+        "maincategoryId":1,
+        "subCategoryId":101,
+        "subsubCategoryId":10102,
+        "image":"OnionRings.png",
+        "rating":4.5,
+        "description":"Crispy golden onion rings perfect for snacks"
+    },
+    {
+        "id":6,
+        "name":"McCain Chilli Garlic Potato Bites",
+        "price":135,
+        "oldPrice":160,
+        "maincategoryId":1,
+        "subCategoryId":101,
+        "subsubCategoryId":10102,
+        "image":"PotatoBites.png",
+        "rating":4.6,
+        "description":"Crunchy chilli garlic potato nuggets"
+    },
+    {
+        "id":7,
+        "name":"Prasuma Spring Rolls Veg",
+        "price":180,
+        "oldPrice":210,
+        "maincategoryId":1,
+        "subCategoryId":101,
+        "subsubCategoryId":10102,
+        "image":"SpringRolls.png",
+        "rating":4.4,
+        "description":"Crispy veg spring rolls with dipping sauce"
+    },
+    {
+        "id":8,
+        "name":"HyFun French Fries",
+        "price":110,
+        "oldPrice":130,
+        "maincategoryId":1,
+        "subCategoryId":101,
+        "subsubCategoryId":10102,
+        "image":"Fries.png",
+        "rating":4.3,
+        "description":"Air fryer friendly crispy french fries"
+    },
+   {
+        "id":9,
+        "name":"McCain Korean Zig Zag Fries",
+        "price":125,
+        "oldPrice":150,
+        "maincategoryId":1,
+        "subCategoryId":101,
+        "subsubCategoryId":10102,
+        "image":"zigzag.png",
+        "rating":4.5,
+        "description":"Korean style spicy zig zag fries"
+    },
+    {
+        "id":10,
+        "name":"Gadre Fish Seekh Kabab",
+        "price":220,
+        "oldPrice":260,
+        "maincategoryId":1,
+        "subCategoryId":101,
+        "subsubCategoryId":10103,
+        "image":"gadre_kabab.png",
+        "rating":4.4,
+        "description":"Delicious ready-to-cook fish seekh kababs"
+    },
+    {
+        "id":11,
+        "name":"Godrej Yummiez Chicken & Cheese Nuggets",
+        "price":180,
+        "oldPrice":210,
+        "maincategoryId":1,
+        "subCategoryId":101,
+        "subsubCategoryId":10103,
+        "image":"yummiez_nuggets.png",
+        "rating":4.5,
+        "description":"Crispy chicken nuggets filled with cheese"
+    },
+    {
+        "id":12,
+        "name":"Venky's Chicken Burger Patty",
+        "price":190,
+        "oldPrice":220,
+        "maincategoryId":1,
+        "subCategoryId":101,
+        "subsubCategoryId":10103,
+        "image":"venkys_patty.png",
+        "rating":4.3,
+        "description":"Juicy chicken burger patties ready to cook"
+    },
+    {
+        "id":13,
+        "name":"IFB Fresh Catch Fish Finger",
+        "price":210,
+        "oldPrice":240,
+        "maincategoryId":1,
+        "subCategoryId":101,
+        "subsubCategoryId":10103,
+        "image":"fish_finger.png",
+        "rating":4.4,
+        "description":"Crispy fish fingers perfect for snacks"
+    },
+    {
+        "id":14,
+        "name":"ITC Master Chef Chicken Seekh Kebab",
+        "price":230,
+        "oldPrice":260,
+        "maincategoryId":1,
+        "subCategoryId":101,
+        "subsubCategoryId":10103,
+        "image":"itc_kebab.png",
+        "rating":4.6,
+        "description":"Authentic chicken seekh kebabs from ITC Master Chef"
+    },
+    {
+        "id":15,
+        "name":"India Gate Basmati Rice 1kg",
+        "price":180,
+        "oldPrice":220,
+        "maincategoryId":1,     
+        "subCategoryId":102,    
+        "subsubCategoryId":10201, 
+        "image":"IndiaGatebasmati.png",
+        "rating":4.6,
+        "description":"Premium long grain basmati rice"
+   },
+   {
+        "id":16,
+        "name":"FortuneBasmati Rice 1kg",
+        "price":180,
+        "oldPrice":220,
+        "maincategoryId":1,     
+        "subCategoryId":102,    
+        "subsubCategoryId":10201, 
+        "image":"Fortunebasmati.png",
+        "rating":4.6,
+       "description": "Premium long grain basmati rice"
+   },
+   {
+        "id": 17,
+        "name": "Daawat Sona Masoori Rice 5kg",
+        "price": 420,
+        "oldPrice": 460,
+        "maincategoryId": 1,
+        "subCategoryId": 102,
+        "subsubCategoryId": 10202,
+        "image":"Daawat_rawrice.png",
+        "rating": 4.6,
+        "description": "Premium Sona Masoori raw rice, lightweight and aromatic"
+   },    
+   { 
+        "id": 18,
+        "name": "DailyGood Boiled Rice 5kg",
+        "price": 260,
+        "oldPrice": 300,
+        "maincategoryId": 1,
+        "subCategoryId": 102,
+        "subsubCategoryId": 10203,
+        "image":"Dailygood_boiled.png",
+        "rating": 4.3,
+        "description": "High quality boiled rice for daily cooking"
+   },
+   {
+        "id": 19,
+        "name": "Wheel Active 2 in 1 Detergent Powder 4kg",
+        "price": 420,
+        "oldPrice": 480,
+        "maincategoryId": 1,
+        "subCategoryId": 103,
+        "subsubCategoryId": 10301,
+        "image":"wheel_powder.png",
+        "rating": 4.4,
+        "description": "Removes tough stains and gives long-lasting freshness"
+   },
+   {
+        "id": 20,
+        "name": "More Light Extra Power Detergent Powder 1kg",
+        "price": 70,
+        "oldPrice": 85,
+        "maincategoryId": 1,
+        "subCategoryId": 103,
+        "subsubCategoryId": 10301,
+        "image":"morelight_powder.png",
+        "rating": 4.2,
+        "description": "Powerful stain removal for bright and clean clothes"
+   },
+   {
+        "id": 21,
+        "name": "Godrej Genteel Matic Liquid Detergent 2kg",
+        "price": 320,
+        "oldPrice": 360,
+        "maincategoryId": 1,
+        "subCategoryId": 103,
+        "subsubCategoryId": 10302,
+        "image": "Genteel_liquid.png",
+        "rating": 4.5,
+        "description": "Mild liquid detergent for top load washing machines"
+    },
+    {
+        "id": 22,
+        "name": "Godrej Fab Liquid Detergent 4L",
+        "price": 420,
+        "oldPrice": 470,
+        "maincategoryId": 1,
+        "subCategoryId": 103,
+        "subsubCategoryId": 10302,
+        "image": "Fab_Liquid.png",
+        "rating": 4.4,
+        "description": "Bright whites and colours with powerful cleaning"
+    },
+    {
+        "id": 23,
+        "name": "Surf Excel Matic Front Load Liquid Detergent 2L",
+        "price": 520,
+        "oldPrice": 580,
+        "maincategoryId": 1,
+        "subCategoryId": 103,
+        "subsubCategoryId": 10302,
+        "image": "surfexcel_liquid.png",
+        "rating": 4.6,
+        "description": "Powerful stain removal for front load washing machines"
+    },
+    {
+        "id": 24,
+        "name": "Rin Matic Top Load Liquid Detergent 2L",
+        "price": 360,
+        "oldPrice": 400,
+        "maincategoryId": 1,
+        "subCategoryId": 103,
+        "subsubCategoryId": 10302,
+        "image": "rin_liquid.png",
+        "rating": 4.4,
+        "description": "Designed for top load washing machines with deep cleaning"
+    },
+    {
+          "id": 25,
+          "name": "Nimyle Herbal Power of Neem Floor Cleaner 1L",
+          "price": 165,
+          "oldPrice": 190,
+          "maincategoryId": 1,
+          "subCategoryId": 104,
+          "subsubCategoryId": 10401,
+          "image":"nimyle_floorCleaner.png",
+          "rating": 4.5,
+          "description": "Herbal neem based floor cleaner that kills germs naturally"
+    },
+    {
+          "id": 26,
+          "name": "Beco Natural Floor Cleaner Liquid 1L",
+          "price": 220,
+          "oldPrice": 250,
+          "maincategoryId": 1,
+          "subCategoryId": 104,
+          "subsubCategoryId": 10401,
+          "image": "Beco_floor.png",
+          "rating": 4.4,
+          "description": "Eco-friendly plant based floor cleaner safe for home"
+    },
+    {
+          "id": 27,
+          "name": "Cif Power & Shine Kitchen Cleaning Spray 500ml",
+          "price": 210,
+          "oldPrice": 240,
+          "maincategoryId": 1,
+          "subCategoryId": 104,
+          "subsubCategoryId": 10402,
+          "image": "cif_kitchen.png",
+          "rating": 4.5,
+          "description": "Removes tough grease and stains for a sparkling kitchen"
+    },
+    {
+          "id": 28,
+          "name": "BECO Max Kitchen Cleaner Liquid 500ml",
+          "price": 190,
+          "oldPrice": 220,
+          "maincategoryId": 1,
+          "subCategoryId": 104,
+          "subsubCategoryId": 10402,
+          "image": "beco_kitchen.png",
+          "rating": 4.4,
+          "description": "Eco-friendly plant based kitchen cleaner for daily use"
+     },
+     {
+          "id": 29,
+          "name": "Mr. Muscle Kitchen Cleaner Spray 500ml",
+          "price": 205,
+          "oldPrice": 235,
+          "maincategoryId": 1,
+          "subCategoryId": 104,
+          "subsubCategoryId": 10402,
+          "image": "Mr_musclekitchen.png",
+          "rating": 4.6,
+          "description": "Powerful grease cutting formula for kitchen surfaces"
+     },
+     {
+          "id": 30,
+          "name": "Hazelnut Cold Coffee",
+          "price": 150,
+          "oldPrice": 180,
+          "maincategoryId": 2,
+          "subCategoryId": 201,
+          "subsubCategoryId": 20101,
+          "image": "hazelnut_coldcoffee.png",
+          "rating": 4.6,
+          "description": "Chilled creamy coffee blended with rich hazelnut flavour"
+      },
+      {
+          "id": 31,
+          "name": "Spanish Cold Coffee",
+          "price": 160,
+          "oldPrice": 190,
+          "maincategoryId": 2,
+          "subCategoryId": 201,
+          "subsubCategoryId": 20102,
+          "image": "spanish_coffee.png",
+          "rating": 4.5,
+          "description": "Rich and creamy Spanish style chilled coffee"
+      },
+      {
+          "id": 32,
+          "name": "Vietnamese Cold Coffee",
+          "price": 170,
+          "oldPrice": 200,
+          "maincategoryId": 2,
+          "subCategoryId": 201,
+          "subsubCategoryId": 20103,
+          "image": "vietnamese Cold Coffee.png",
+          "rating": 4.6,
+          "description": "Strong and sweet Vietnamese style iced coffee"
+      },
+      {
+          "id": 33,
+          "name": "Hot Americano Coffee",
+          "price": 120,
+          "oldPrice": 150,
+          "maincategoryId": 2,
+          "subCategoryId": 202,
+          "subsubCategoryId": 20201,
+          "image": "HotAmericano_Coffee.png",
+          "rating": 4.6,
+          "description": "Freshly brewed hot Americano with rich aroma and strong taste"
+      },
+      {
+          "id": 34,
+          "name": "Hot Latte Coffee",
+          "price": 140,
+          "oldPrice": 170,
+          "maincategoryId": 2,
+          "subCategoryId": 202,
+          "subsubCategoryId": 20202,
+          "image": "latte_Cofee.png",
+          "rating": 4.7,
+          "description": "Smooth and creamy hot latte made with fresh milk and espresso"
+     },
+     {
+          "id": 35,
+          "name": "Lemon Iced Tea",
+          "price": 90,
+          "oldPrice": 120,
+          "maincategoryId": 2,
+          "subCategoryId": 203,
+          "subsubCategoryId": 20301,
+          "image": "lemoniced_tea.png",
+          "rating": 4.5,
+          "description": "Refreshing chilled lemon iced tea with a tangy citrus taste"
+     },
+     {
+          "id": 36,
+          "name": "Mixed Berry Shake",
+          "price": 130,
+          "oldPrice": 160,
+          "maincategoryId": 2,
+          "subCategoryId": 203,
+          "subsubCategoryId": 20302,
+          "image": "mixedberry_shake.png",
+          "rating": 4.6,
+          "description": "Thick and creamy shake made with fresh mixed berries"
+     },
+     {
+          "id": 37,
+          "name": "Coconut Chia Cooler",
+          "price": 120,
+          "oldPrice": 150,
+          "maincategoryId": 2,
+          "subCategoryId": 203,
+          "subsubCategoryId": 20303,
+          "image": "coconutchia_cooler.png",
+          "rating": 4.5,
+          "description": "Refreshing coconut drink with healthy chia seeds"
+     },
+     {
+          "id": 38,
+          "name": "Fresh Strawberry ",
+          "price": 90,
+          "oldPrice": 110,
+          "maincategoryId": 3,
+          "subCategoryId": 301,
+          "subsubCategoryId": 30101,
+          "image": "strawberry.jpg",
+          "rating": 4.6,
+          "description": "Fresh and juicy strawberries rich in vitamins"
+     },
+     {
+          "id": 39,
+          "name": "Fresh Apple",
+          "price": 120,
+          "oldPrice": 150,
+          "maincategoryId": 3,
+          "subCategoryId": 301,
+          "subsubCategoryId": 30102,
+          "image": "apple.jpg",
+          "rating": 4.7,
+          "description": "Fresh and crispy apples rich in fiber and vitamins"
+      },
+      {
+          "id": 40,
+          "name": "Fresh Orange",
+          "price": 80,
+          "oldPrice": 100,
+          "maincategoryId": 3,
+          "subCategoryId": 301,
+          "subsubCategoryId": 30103,
+          "image": "orange.jpg",
+          "rating": 4.6,
+          "description": "Fresh and juicy oranges rich in vitamin C and antioxidants"
+      },
+      {
+          "id": 41,
+          "name": "Fresh Banana",
+          "price": 60,
+          "oldPrice": 75,
+          "maincategoryId": 3,
+          "subCategoryId": 301,
+          "subsubCategoryId": 30104,
+          "image": "banana.jpg",
+          "rating": 4.7,
+          "description": "Fresh and naturally sweet bananas rich in potassium and energy"
+      },
+      {
+          "id": 42,
+          "name": "Sindhura Mango",
+          "price": 140,
+          "oldPrice": 180,
+          "maincategoryId": 3,
+          "subCategoryId": 301,
+          "subsubCategoryId": 30105,
+          "image": "sindhura_mango.png",
+          "rating": 4.8,
+          "description": "Fresh and juicy Sindhura mangoes with rich sweetness and aroma"
+      },
+      {
+          "id": 43,
+          "name": "Fresh Tomato",
+          "price": 40,
+          "oldPrice": 55,
+          "maincategoryId": 3,
+          "subCategoryId": 302,
+          "subsubCategoryId": 30201,
+          "image": "tomato.jpg",
+          "rating": 4.5,
+          "description": "Fresh and ripe tomatoes perfect for cooking and salads"
+      },
+      {
+          "id": 44,
+          "name": "Fresh Carrot",
+          "price": 50,
+          "oldPrice": 65,
+          "maincategoryId": 3,
+          "subCategoryId": 302,
+          "subsubCategoryId": 30202,
+          "image": "carrot.jpg",
+          "rating": 4.6,
+          "description": "Fresh and crunchy carrots rich in beta-carotene and vitamins"
+      },
+      {
+          "id": 45,
+          "name": "Fresh Potatoes",
+          "price": 45,
+          "oldPrice": 60,
+          "maincategoryId": 3,
+          "subCategoryId": 302,
+          "subsubCategoryId": 30203,
+          "image": "potato.jpg",
+          "rating": 4.5,
+          "description": "Fresh and farm-picked potatoes ideal for everyday cooking"
+      },
+      {
+          "id": 46,
+          "name": "Fresh Broccoli",
+          "price": 95,
+          "oldPrice": 120,
+          "maincategoryId": 3,
+          "subCategoryId": 302,
+          "subsubCategoryId": 30204,
+          "image": "broccoli.png",
+          "rating": 4.6,
+          "description": "Fresh and healthy broccoli rich in fiber and vitamins"
+      },
+      {
+          "id": 47,
+          "name": "Fresh Grown Spinach",
+          "price": 35,
+          "oldPrice": 50,
+          "maincategoryId": 3,
+          "subCategoryId": 302,
+          "subsubCategoryId": 30205,
+          "image": "grown_spinach.png",
+          "rating": 4.6,
+          "description": "Fresh farm-grown spinach rich in iron and nutrients"
+      },
+      {
+          "id": 48,
+          "name": "Soft Plush Cat Toy",
+          "price": 220,
+          "oldPrice": 260,
+          "maincategoryId": 4,
+          "subCategoryId": 401,
+          "subsubCategoryId": 40101,
+          "image": "CatToy.png",
+          "rating": 4.7,
+          "description": "Cute and soft plush cat toy perfect for kids and gifting"
+      },
+      {
+          "id": 49,
+          "name": "Unicorn Soft Toy",
+          "price": 350,
+          "oldPrice": 420,
+          "maincategoryId": 4,
+          "subCategoryId": 401,
+          "subsubCategoryId": 40102,
+          "image": "unicon_toys.png",
+          "rating": 4.8,
+          "description": "Cute and colorful unicorn soft toy perfect for kids and gifting"
+      },
+      {
+          "id": 50,
+          "name": "Octopus Soft Toy",
+          "price": 300,
+          "oldPrice": 360,
+          "maincategoryId": 4,
+          "subCategoryId": 401,
+          "subsubCategoryId": 40103,
+          "image": "Octopustoy.png",
+          "rating": 4.7,
+          "description": "Soft and cuddly octopus toy perfect for kids and gifting"
+      },
+      {
+          "id": 51,
+          "name": "Penguin Soft Toy",
+          "price": 280,
+          "oldPrice": 340,
+          "maincategoryId": 4,
+          "subCategoryId": 401,
+          "subsubCategoryId": 40104,
+          "image": "penguin_toy.png",
+          "rating": 4.7,
+          "description": "Cute and soft penguin toy perfect for kids and gifting"
+      },
+      {
+         "id": 52,
+          "name": "Teddy Bear Soft Toy",
+          "price": 400,
+          "oldPrice": 480,
+          "maincategoryId": 4,
+          "subCategoryId": 401,
+          "subsubCategoryId": 40105,
+          "image": "teddybear_toy.png",
+          "rating": 4.9,
+          "description": "Classic soft and cuddly teddy bear perfect for kids and gifting"
+      },
+      {
+          "id": 53,
+          "name": "Step Building Blocks Set",
+          "price": 550,
+          "oldPrice": 650,
+          "maincategoryId": 4,
+          "subCategoryId":402 ,
+          "subsubCategoryId": 40201,
+          "image": "stepbuilding_blocks.jpg",
+          "rating": 4.6,
+          "description": "Creative step building blocks set that improves kids imagination and motor skills"
+      },  
+      {
+          "id": 54,
+          "name": "Ludo Board Game",
+          "price": 180,
+          "oldPrice": 220,
+          "maincategoryId": 4,
+          "subCategoryId": 402,
+          "subsubCategoryId": 40202,
+          "image": "ludoboard_game.jpg",
+          "rating": 4.6,
+          "description": "Classic family ludo board game for fun and entertainment"
+      },
+      {
+         "id": 55,
+          "name": "Number Puzzle Floor Mat",
+          "price": 650,
+          "oldPrice": 780,
+          "maincategoryId": 4,
+          "subCategoryId": 402,
+          "subsubCategoryId": 40203,
+          "image": "numberpuzzle.png",
+          "rating": 4.7,
+          "description": "Soft foam number puzzle floor mat for kids learning and play"
+      },
+      {
+          "id": 56,
+          "name": "Archery Set with Carry Quiver",
+          "price": 520,
+          "oldPrice": 620,
+          "maincategoryId": 4,
+          "subCategoryId": 402,
+          "subsubCategoryId": 40204,
+          "image": "archery.png",
+          "rating": 4.5,
+          "description": "Fun and safe kids archery set with bow, arrows and carry quiver"
+      },
+      {
+          "id": 57,
+          "name": "Chess Board Game",
+          "price": 250,
+          "oldPrice": 320,
+          "maincategoryId": 4,
+          "subCategoryId": 402,
+          "subsubCategoryId": 40205,
+          "image": "chess.jpg",
+          "rating": 4.7,
+          "description": "Classic chess board game that improves strategy and thinking skills"
+      },
+      {
+          "id": 58,
+          "name": "Glitter Pipe Cleaners",
+          "price": 150,
+          "oldPrice": 190,
+          "maincategoryId": 4,
+          "subCategoryId": 403,
+          "subsubCategoryId": 40301,
+          "image": "pipe_cleaners.png",
+          "rating": 4.6,
+          "description": "Colorful glitter pipe cleaners perfect for kids art and craft activities"
+      },
+      {
+          "id": 59,
+          "name": "School Project Craft Kit",
+          "price": 320,
+          "oldPrice": 380,
+          "maincategoryId": 4,
+          "subCategoryId": 403,
+          "subsubCategoryId": 40302,
+          "image": "craft_kit.png",
+          "rating": 4.7,
+          "description": "Complete craft kit for school projects and fun DIY activities"
+      },
+      {
+          "id": 60,
+          "name": "Peacock Design Painting Kit",
+          "price": 280,
+          "oldPrice": 340,
+          "maincategoryId": 4,
+          "subCategoryId": 403,
+          "subsubCategoryId": 40303,
+          "image": "painting_kit.png",
+          "rating": 4.6,
+          "description": "Creative peacock design painting kit for kids art and craft fun"
+      },
+      {
+          "id": 61,
+          "name": "Wooden Doll Painting Kit",
+          "price": 260,
+          "oldPrice": 320,
+          "maincategoryId": 4,
+          "subCategoryId": 403,
+          "subsubCategoryId": 40304,
+          "image": "doll_painting.png",
+          "rating": 4.6,
+          "description": "Fun wooden doll painting kit that enhances creativity and artistic skills"
+      },
+      {
+          "id": 62,
+          "name": "Whiteline Plastic Torsio Plus Hand Blender",
+          "price": 899,
+          "oldPrice": 1099,
+          "maincategoryId": 5,
+          "subCategoryId": 501,
+          "subsubCategoryId": 50101,
+          "image": "hand_blender.png",
+          "rating": 4.5,
+          "description": "Powerful and easy-to-use hand blender perfect for kitchen mixing and blending"
+      },
+      {
+          "id": 63,
+          "name": "Air Fryer",
+          "price": 5499,
+          "oldPrice": 6499,
+          "maincategoryId": 5,
+          "subCategoryId": 501,
+          "subsubCategoryId": 50102,
+          "image": "Airfryer.png",
+          "rating": 4.6,
+          "description": "Healthy cooking air fryer with low oil usage for crispy and tasty food"
+      },
+      {
+          "id": 64,
+          "name": "Sandwich Maker",
+          "price": 1299,
+          "oldPrice": 1599,
+          "maincategoryId": 5,
+          "subCategoryId": 501,
+          "subsubCategoryId": 50103,
+          "image": "sandwich_maker.png",
+          "rating": 4.5,
+          "description": "Compact sandwich maker perfect for quick and tasty snacks"
+      },
+      {
+          "id": 65,
+          "name": "Coffee Maker",
+          "price": 2499,
+          "oldPrice": 2999,
+          "maincategoryId": 5,
+          "subCategoryId": 501,
+          "subsubCategoryId": 50104,
+          "image": "Coffee_Maker.png",
+          "rating": 4.6,
+          "description": "Easy-to-use coffee maker for fresh and flavorful coffee at home"
+      },
+      {
+          "id": 66,
+          "name": "Ice Maker Machine",
+          "price": 7999,
+          "oldPrice": 8999,
+          "maincategoryId": 5,
+          "subCategoryId": 501,
+          "subsubCategoryId": 50105,
+          "image": "ice_maker.png",
+          "rating": 4.6,
+          "description": "Fast and efficient ice maker machine perfect for home and parties"
+      },
+      {
+          "id": 67,
+          "name": "Wireless Mouse",
+          "price": 699,
+          "oldPrice": 899,
+          "maincategoryId": 5,
+          "subCategoryId": 502,
+          "subsubCategoryId": 50201,
+          "image": "Wireless_Mouse.png",
+          "rating": 4.5,
+          "description": "Ergonomic wireless mouse with smooth tracking and long battery life"
+      },
+      {
+          "id": 68,
+          "name": "Zebronics Wired Keyboard",
+          "price": 599,
+          "oldPrice": 749,
+          "maincategoryId": 5,
+          "subCategoryId": 502,
+          "subsubCategoryId": 50202,
+          "image": "Wired_keyboard.png",
+          "rating": 4.5,
+          "description": "Durable wired keyboard with comfortable typing and USB connectivity"
+      },
+      {
+          "id": 69,
+          "name": "SanDisk Ultra 64GB USB Drive",
+          "price": 699,
+          "oldPrice": 899,
+          "maincategoryId": 5,
+          "subCategoryId": 502,
+          "subsubCategoryId": 50203,
+          "image": "USB_Drive.png",
+          "rating": 4.6,
+          "description": "High-speed 64GB USB flash drive for fast data transfer and storage"
+      },
+      {
+          "id": 70,
+          "name": "Zebronics ZEB-180HB 3-Port USB Hub",
+          "price": 399,
+          "oldPrice": 499,
+          "maincategoryId": 5,
+          "subCategoryId": 502,
+          "subsubCategoryId": 50204,
+          "image": "USB_Hub.png",
+          "rating": 4.5,
+          "description": "Compact 3-port USB hub for connecting multiple devices"
+      },
+      {
+          "id": 71,
+          "name": "Everprotect Multi Plug",
+          "price": 349,
+          "oldPrice": 449,
+          "maincategoryId": 5,
+          "subCategoryId": 502,
+          "subsubCategoryId": 50205,
+          "image": "Multi_Plug.png",
+          "rating": 4.5,
+          "description": "Durable multi plug adapter for safe and convenient power connectivity"
+      },
+      {
+          "id": 72,
+          "name": "Wired Earphones",
+          "price": 399,
+          "oldPrice": 499,
+          "maincategoryId": 5,
+          "subCategoryId": 503,
+          "subsubCategoryId": 50301,
+          "image": "wired_earphones.png",
+          "rating": 4.5,
+          "description": "Comfortable wired earphones with clear sound and deep bass"
+      },
+      {
+          "id": 73,
+          "name": "Bluetooth Wireless Speaker",
+          "price": 1299,
+          "oldPrice": 1599,
+          "maincategoryId": 5,
+          "subCategoryId": 503,
+          "subsubCategoryId": 50302,
+          "image": "Bluetooth_speaker.png",
+          "rating": 4.6,
+          "description": "Portable wireless speaker with powerful sound and long battery life"
+      },
+      {
+          "id": 74,
+          "name": "Wireless Bluetooth Headphones",
+          "price": 1999,
+          "oldPrice": 2499,
+          "maincategoryId": 5,
+          "subCategoryId": 503,
+          "subsubCategoryId": 50303,
+          "image": "Bluetooth_headphones.png",
+          "rating": 4.6,
+          "description": "Over-ear wireless headphones with deep bass and long battery backup"
+      },
+      {
+          "id": 75,
+          "name": "Portronics Wireless Stereo Headset",
+          "price": 1499,
+          "oldPrice": 2999,
+          "maincategoryId": 5,
+          "subCategoryId": 503,
+          "subsubCategoryId": 50304,
+          "image": "portronics_headset.png",
+          "rating": 4.5,
+          "description": "High-fidelity wireless stereo headset with foldable design and noise isolation"
+      },
+      {
+          "id": 76,
+          "name": "Aroma NB138 Ascrow",
+          "price": 899,
+          "oldPrice": 1999,
+          "maincategoryId": 5,
+          "subCategoryId": 503,
+          "subsubCategoryId": 50305,
+          "image": "Aroma.png",
+          "rating": 4.3,
+          "description": "Powerful wireless neckband featuring heavy bass, 60 hours playtime, and a comfortable ergonomic fit"
+      },
+      {
+          "id": 78,
+          "name": "Apple iPhone 11 Pro",
+          "price": 45999,
+          "oldPrice": 52999,
+          "maincategoryId": 6,
+          "subCategoryId": 601,
+          "subsubCategoryId": 60101,
+          "image": "iphone11_pro.png",
+          "rating": 4.8,
+          "description": "Premium flagship smartphone with Triple-camera system, Super Retina XDR display, and A13 Bionic chip"
+      },
+      {
+          "id": 79,
+          "name": "Apple iPhone 12 Mini",
+          "price": 49900,
+          "oldPrice": 59900,
+          "maincategoryId": 6,
+          "subCategoryId": 601,
+          "subsubCategoryId": 60102,
+          "image": "iphone12_mini.png",
+          "rating": 4.5,
+          "description": "Compact 5G smartphone with Super Retina XDR display, A14 Bionic chip, and advanced dual-camera system"
+      },
+      {
+          "id": 80,
+          "name": "Apple iPhone 14",
+          "price": 69900,
+          "oldPrice": 79900,
+          "maincategoryId": 6,
+          "subCategoryId": 601,
+          "subsubCategoryId": 60103,
+          "image": "iphone_14.png",
+          "rating": 4.7,
+          "description": "Advanced dual-camera system, All-day battery life, and Action mode for smooth handheld videos"
+       },
+       {
+          "id": 81,
+          "name": "Apple iPhone 15",
+          "price": 79900,
+          "oldPrice": 89900,
+          "maincategoryId": 6,
+          "subCategoryId": 601,
+          "subsubCategoryId": 60104,
+          "image": "iphone_15.png",
+          "rating": 4.8,
+          "description": "Features Dynamic Island, a 48MP Main camera, and USB-C, all in a durable color-infused glass and aluminum design"
+       },
+       {
+          "id": 82,
+          "name": "Apple iPhone 17e Pro",
+          "price": 119900,
+          "oldPrice": 129900,
+          "maincategoryId": 6,
+          "subCategoryId": 601,
+          "subsubCategoryId": 60105,
+          "image": "iphone17e_pro.png",
+          "rating": 4.9,
+          "description": "Next-generation flagship with advanced AI capabilities, ultra-slim bezel, and pro-grade camera system"
+       },
+       {
+          "id": 83,
+          "name": "Realme P4 5G",
+          "price": 16999,
+          "oldPrice": 19999,
+          "maincategoryId": 6,
+          "subCategoryId": 602,
+          "subsubCategoryId": 60201,
+          "image": "realmep4_5g.png",
+          "rating": 4.4,
+          "description": "Powerful 5G performance with a smooth high-refresh-rate display and long-lasting battery life"
+       },
+       {
+          "id": 84,
+          "name": "Realme Narzo 50i",
+          "price": 7499,
+          "oldPrice": 9999,
+          "maincategoryId": 6,
+          "subCategoryId": 602,
+          "subsubCategoryId": 60202,
+          "image": "narzo_50i.png",
+          "rating": 4.1,
+          "description": "Stylish budget smartphone with a large display and massive 5000mAh battery for all-day usage"
+       },
+       {
+          "id": 85,
+          "name": "Realme Narzo 60 Pro 5G",
+          "price": 23999,
+          "oldPrice": 26999,
+          "maincategoryId": 6,
+          "subCategoryId": 602,
+          "subsubCategoryId": 60203,
+          "image": "narzo60_pro.png",
+          "rating": 4.6,
+          "description": "Premium vegan leather design with 120Hz Curved Vision Display and 100MP OIS ProLight camera"
+       },
+       {
+          "id": 86,
+          "name": "Realme C83 5G Mobile Phone",
+          "price": 13999,
+          "oldPrice": 16999,
+          "maincategoryId": 6,
+          "subCategoryId": 602,
+          "subsubCategoryId": 60204,
+          "image": "realmec83_5g.png",
+          "rating": 4.3,
+          "description": "Affordable 5G smartphone with high-speed performance, sleek design, and enhanced camera features"
+       },
+       {
+          "id": 87,
+          "name": "Realme Narzo 80 Lite 5G",
+          "price": 15999,
+          "oldPrice": 18999,
+          "maincategoryId": 6,
+          "subCategoryId": 602,
+          "subsubCategoryId": 60205,
+          "image": "narzo80_lite.png",
+          "rating": 4.4,
+          "description": "Slim and lightweight 5G smartphone with a bright AMOLED display and fast charging capabilities"
+       },
+       {
+          "id": 88,
+          "name": "Samsung Galaxy A35 5G",
+          "price": 27999,
+          "oldPrice": 33999,
+          "maincategoryId": 6,
+          "subCategoryId": 603,
+          "subsubCategoryId": 60301,
+          "image": "galaxy_a35.png",
+          "rating": 4.4,
+          "description": "Vibrant Super AMOLED display with Knox Security, IP67 water resistance, and triple-lens camera"
+       },
+       {
+          "id": 89,
+          "name": "Samsung Galaxy S23 FE 5G",
+          "price": 35999,
+          "oldPrice": 59999,
+          "maincategoryId": 6,
+          "subCategoryId": 603,
+          "subsubCategoryId": 60302,
+          "image": "galaxys23_fe.png",
+          "rating": 4.5,
+          "description": "Epic flagship experiences with pro-grade camera, long-lasting battery, and stunning nightography"
+       },
+       {
+          "id": 90,
+          "name": "Samsung Galaxy A57 A37 5G",
+          "price": 29999,
+          "oldPrice": 35999,
+          "maincategoryId": 6,
+          "subCategoryId": 603,
+          "subsubCategoryId": 60303,
+          "image": "galaxya57_a37.png",
+          "rating": 4.5,
+          "description": "Powerful 5G performance with an enhanced AMOLED display, superior camera clarity, and sleek modern design"
+       },
+       {
+          "id":91 ,
+          "name": "Samsung Galaxy S24 5G",
+          "price": 74999,
+          "oldPrice": 79999,
+          "maincategoryId": 6,
+          "subCategoryId": 603,
+          "subsubCategoryId": 60304,
+          "image": "galaxys24_5G.png",
+          "rating": 4.8,
+          "description": "Experience the power of Galaxy AI with a stunning LTPO display, pro-grade 50MP camera, and all-day battery life"
+       },
+       {
+          "id": 92,
+          "name": "Samsung Galaxy A03s",
+          "price": 9499,
+          "oldPrice": 11999,
+          "maincategoryId": 6,
+          "subCategoryId": 603,
+          "subsubCategoryId": 60305,
+          "image": "galaxy_a03s.png",
+          "rating": 4.0,
+          "description": "Essential features with a large 6.5-inch Infinity-V display, triple camera system, and long-lasting 5000mAh battery"
+       },
+       {
+          "id": 93,
+          "name": "Pink Petal Soft Blush",
+          "price": 329,
+          "oldPrice": 429,
+          "maincategoryId": 7,
+          "subCategoryId": 701,
+          "subsubCategoryId": 70101,
+          "image": "Pinkpetal_blush.jpg",
+          "rating": 4.2,
+          "description": "Soft powder blush with smooth blendable texture for natural everyday glow"
+       },
+       {
+          "id": 94,
+          "name": "Ruby Matte Lipstick",
+          "price": 249,
+          "oldPrice": 349,
+          "maincategoryId": 7,
+          "subCategoryId": 701,
+          "subsubCategoryId": 70102,
+          "image": "ruby_lipstic.jpg",
+          "rating": 4.4,
+          "description": "Rich matte lipstick with intense color payoff and long lasting formula"
+       },
+       {
+          "id": 95,
+          "name": "Makeup Brush Set (8 pcs)",
+          "price": 599,
+          "oldPrice": 799,
+          "maincategoryId": 7,
+          "subCategoryId": 701,
+          "subsubCategoryId": 70103,
+          "image": "brush_set.jpg",
+          "rating": 4.5,
+          "description": "Professional soft bristle makeup brush set for full face makeup"
+       },
+       {
+          "id": 96,
+          "name": "3D Volume False Eyelashes",
+           "price": 199,
+          "oldPrice": 299,
+          "maincategoryId": 7,
+          "subCategoryId": 701,
+          "subsubCategoryId": 70104,
+          "image": "Eyelashes_set.jpg",
+          "rating": 4.3,
+          "description": "Reusable lightweight eyelashes that give dramatic eye look"
+       },
+       {
+          "id": 97,
+          "name": "Pastel Matte Nail Polish - Lavender",
+          "price": 149,
+          "oldPrice": 199,
+          "maincategoryId": 7,
+          "subCategoryId": 701,
+          "subsubCategoryId": 70105,
+          "image": "mattenail_polish.png",
+          "rating": 4.4,
+          "description": "Smooth pastel matte finish nail polish for stylish everyday wear"
+       },
+       {
+          "id": 98,
+          "name": "POND'S Serum Boost Sunscreen SPF 50 PA+++",
+          "price": 349,
+          "oldPrice": 449,
+          "maincategoryId": 7,
+          "subCategoryId": 702,
+          "subsubCategoryId": 70201,
+          "image": "ponds_serum.png",
+          "rating": 4.5,
+          "description": "Lightweight serum sunscreen with SPF 50 PA+++ that protects skin from harmful UV rays and provides hydration with a non-greasy finish"
+       },
+       {
+          "id": 99,
+          "name": "Aqua Gel Sunscreen SPF 50 PA+++",
+          "price": 399,
+          "oldPrice": 499,
+          "maincategoryId": 7,
+          "subCategoryId": 702,
+          "subsubCategoryId": 70202,
+          "image": "gel_sunscreen.png",
+          "rating": 4.4,
+          "description": "Ultra-light gel sunscreen that absorbs quickly, leaves no white cast, and provides long-lasting sun protection"
+       },
+       {
+          "id": 100,
+          "name": "Dot & Key Vitamin C + E Super Bright Sunscreen SPF 50",
+          "price": 495,
+          "oldPrice": 595,
+          "maincategoryId": 7,
+          "subCategoryId": 702,
+          "subsubCategoryId": 70203,
+          "image": "dotkey_vitc_sunscreen.png",
+          "rating": 4.6,
+          "description": "Vitamin C & E infused sunscreen that brightens skin, reduces tanning, and protects from harmful UV rays with a lightweight finish"
+       },
+       {
+          "id": 101,
+          "name": "Foxtale Glow Sunscreen SPF 50 PA+++",
+          "price": 445,
+          "oldPrice": 545,
+          "maincategoryId": 7,
+          "subCategoryId": 702,
+          "subsubCategoryId": 70204,
+          "image": "foxtale_glow_sunscreen.png",
+          "rating": 4.5,
+          "description": "Glow-boosting sunscreen that hydrates skin, adds natural radiance, and protects against UVA & UVB rays"
+       },
+       {
+          "id": 102,
+          "name": "Lakme Sun Expert Ultra Matte Sunscreen SPF 50 PA+++",
+          "price": 499,
+          "oldPrice": 599,
+          "maincategoryId": 7,
+          "subCategoryId": 702,
+          "subsubCategoryId": 70205,
+          "image": "lakme_sunscreen.jpg",
+          "rating": 4.4,
+          "description": "Ultra matte sunscreen that protects skin from sun damage, prevents tanning, and keeps skin oil-free for hours"
+       },
+       {
+          "id": 103,
+          "name": "Men's Quick Dry Gym Vest",
+          "price": 399,
+          "oldPrice": 599,
+          "maincategoryId": 8,
+          "subCategoryId": 801,
+          "subsubCategoryId": 80101,
+          "image": "gym_vest.png",
+          "rating": 4.3,
+          "description": "Breathable and sweat-wicking gym vest designed for workouts, running, and active training sessions"
+       },
+       {
+          "id": 104,
+          "name": "Men's Full Sleeve Cotton T-Shirt",
+          "price": 499,
+          "oldPrice": 699,
+          "maincategoryId": 8,
+          "subCategoryId": 801,
+          "subsubCategoryId": 80102,
+          "image": "full_sleeve_Tshirt.png",
+          "rating": 4.4,
+          "description": "Comfortable full sleeve cotton T-shirt with breathable fabric, perfect for casual and everyday wear"
+       },
+       {
+          "id": 105,
+          "name": "Men's Casual Slim Fit Shirt",
+          "price": 799,
+          "oldPrice": 999,
+          "maincategoryId": 8,
+          "subCategoryId": 801,
+          "subsubCategoryId": 80103,
+          "image": "mens_casual_shirt.png",
+          "rating": 4.5,
+          "description": "Stylish slim fit shirt made with soft breathable fabric, perfect for office and casual outings"
+       },
+       {
+          "id": 106,
+          "name": "Men's Cotton Track Pant",
+          "price": 699,
+          "oldPrice": 899,
+          "maincategoryId": 8,
+          "subCategoryId": 801,
+          "subsubCategoryId": 80104,
+          "image": "mens_track_pant.png",
+          "rating": 4.4,
+          "description": "Soft cotton track pants with elastic waistband and side pockets, ideal for workouts and daily wear"
+       },
+       {
+          "id": 107,
+          "name": "Maleno Men's Solid Cream Trousers",
+          "price": 999,
+          "oldPrice": 1299,
+          "maincategoryId": 8,
+          "subCategoryId": 801,
+          "subsubCategoryId": 80105,
+          "image": "menscream_trousers .png",
+          "rating": 4.5,
+          "description": "Elegant solid cream trousers made from premium fabric, perfect for office and formal occasions"
+       },
+       {
+          "id": 108,
+          "name": "Women's Floral Fancy Dress",
+          "price": 1199,
+          "oldPrice": 1499,
+          "maincategoryId": 8,
+          "subCategoryId": 802,
+          "subsubCategoryId": 80201,
+          "image": "womenfancy_dress.png",
+          "rating": 4.6,
+          "description": "Beautiful floral fancy dress made with lightweight fabric, perfect for parties and special occasions"
+       },
+       {
+          "id": 109,
+          "name": "Stylish Printed Women Dress",
+          "price": 1099,
+          "oldPrice": 1399,
+          "maincategoryId": 8,
+          "subCategoryId": 802,
+          "subsubCategoryId": 80202,
+          "image": "printed_women_dress.png",
+          "rating": 4.5,
+          "description": "Trendy printed dress with soft fabric and comfortable fit, ideal for casual and party wear"
+       },
+       {
+          "id": 110,
+          "name": "Women's Casual Shirt Combo (Pack of 2)",
+          "price": 1299,
+          "oldPrice": 1599,
+          "maincategoryId": 8,
+          "subCategoryId": 802,
+          "subsubCategoryId": 80203,
+          "image": "Womenshirt_combo.png",
+          "rating": 4.3,
+          "description": "Pack of 2 stylish casual shirts made with soft breathable fabric, perfect for office and daily wear"
+       },
+       {
+          "id": 111,
+          "name": "Charming Floral Wedding Gown",
+          "price": 1899,
+          "oldPrice": 2299,
+          "maincategoryId": 8,
+          "subCategoryId": 802,
+          "subsubCategoryId": 80204,
+          "image": "floral_wedding_gown.png",
+          "rating": 4.7,
+          "description": "Elegant floral pattern gown designed for weddings and special occasions with premium flowing fabric"
+       },
+       {
+          "id": 112,
+          "name": "Delta Fabric Casual Dress",
+          "price": 1149,
+          "oldPrice": 1449,
+          "maincategoryId": 8,
+          "subCategoryId": 802,
+          "subsubCategoryId": 80205,
+          "image": "deltafabric_dress.png",
+          "rating": 4.4,
+          "description": "Comfortable delta fabric dress with soft texture and elegant design for everyday wear"
+       },
+       {
+          "id": 113,
+          "name": "Kids Stylish Printed T-Shirt",
+          "price": 349,
+          "oldPrice": 499,
+          "maincategoryId": 8,
+          "subCategoryId": 803,
+          "subsubCategoryId": 80301,
+          "image": "kids_stylish_Tshirt.png",
+          "rating": 4.5,
+          "description": "Soft cotton printed T-shirt designed for kids with vibrant colors and comfortable fit"
+       },
+       {
+          "id": 114,
+          "name": "Boys Traditional Dhoti & Shirt Set",
+          "price": 899,
+          "oldPrice": 1199,
+          "maincategoryId": 8,
+          "subCategoryId": 803,
+          "subsubCategoryId": 80302,
+          "image": "boys_dhoti_shirt.png",
+          "rating": 4.6,
+          "description": "Traditional dhoti and shirt set for boys, perfect for festivals and special occasions"
+       },
+       {
+          "id": 115,
+          "name": "Girls Party Wear Frock",
+          "price": 799,
+          "oldPrice": 999,
+          "maincategoryId": 8,
+          "subCategoryId": 803,
+          "subsubCategoryId": 80303,
+          "image": "girls_frock.png",
+          "rating": 4.6,
+          "description": "Cute and stylish party wear frock for girls with soft fabric and elegant design"
+       },
+       {
+          "id": 116,
+          "name": "Kids Party Wear Kurta",
+          "price": 699,
+          "oldPrice": 899,
+          "maincategoryId": 8,
+          "subCategoryId": 803,
+          "subsubCategoryId": 80304,
+          "image": "kidsparty_kurta.png",
+          "rating": 4.5,
+          "description": "Elegant party wear kurta for kids made with soft breathable fabric, perfect for festive occasions"
+       },
+       {
+          "id": 117,
+          "name": "Girls Fancy Top Palazzo Set",
+          "price": 899,
+          "oldPrice": 1199,
+          "maincategoryId": 8,
+          "subCategoryId": 803,
+          "subsubCategoryId": 80305,
+          "image": "girlstop_palazzo.png",
+          "rating": 4.6,
+          "description": "Trendy top and palazzo set for girls with soft fabric and stylish design for parties and outings"
+    
+        }
+    
+     ]
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+       
+       
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+      
+
+
+
+
+
+
+
+
+
+    
+
+    
+
+
+
